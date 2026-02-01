@@ -1,0 +1,48 @@
+{
+  "name": "@nhogs/table-logger",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "A lightweight, zero-dependency, and state-aware Unicode table logger for Node.js.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nhogs/table-logger.git"
+  },
+  "keywords": [
+    "logger",
+    "table",
+    "cli",
+    "unicode",
+    "terminal"
+  ],
+  "author": "nhogs",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "prettier": "^3.8.1",
+    "tsdown": "^0.20.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  },
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  }
+}
